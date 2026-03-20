@@ -1,0 +1,10 @@
+[package]
+name = "light-parse"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde_json = "1.0"
+rust_xlsxwriter = "0.57"
+chrono = "0.4"
+regex = "1.10"
